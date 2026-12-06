@@ -1,0 +1,6 @@
+{
+  "name": "AeroTunnel 3D",
+  "description": "Virtual wind tunnel and aerodynamic optimization test bench with real-time streamlines, pressure mapping, lift/drag telemetry, and exportable engineering reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
